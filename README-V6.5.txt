@@ -1,0 +1,1 @@
+34 model/series references; 9 additional optimized supplier image files. Photos are illustrative unless supplier-labelled; all specifications and availability require confirmation. Open models.html or Machine models in navigation. No live browser or form tests performed. Existing category PDF sheets retained.
