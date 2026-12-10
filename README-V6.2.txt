@@ -1,0 +1,1 @@
+V6.2 preview. Includes equipment catalogue and seven technical enquiry sheets, not certified specifications. French and Arabic overview pages only; full catalogue and interactive pages remain English. Formspree endpoint retained; live submission not tested. Open index.html via a local web server or GitHub Pages. Keep V6.1 backup.

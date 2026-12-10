@@ -1,0 +1,1 @@
+(() => { const v = document.getElementById('quarry-video'); if (!v) return; if (matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return; v.muted = true; v.loop = true; v.src = v.dataset.src; v.play().catch(() => {}); })();

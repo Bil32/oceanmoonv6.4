@@ -1,0 +1,1 @@
+Mobile refinement of V6.3: responsive secondary navigation, touch targets, single-column forms, scrollable comparison, viewport-sized photo viewer, reduced-motion support and floating WhatsApp adjustments. Browser/device and live submission tests are not certified. Existing catalogue, datasheets, reference enquiry and contact settings retained. Test over HTTP before deployment.

@@ -1,0 +1,1 @@
+V6.3: reference enquiry finder, quotation basket, comparison. No live inventory. Formspree attachment support and browser testing pending. Existing language pages retained; full translations and analytics/social setup pending.
